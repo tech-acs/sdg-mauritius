@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,"Ministry of Environment, Solid Waste Management and Climate Change",SG_HAZ_CMRBASEL,480,PT,2025-03-21T00:00:00,2020-2024,50.0
+2020,A,0,"Ministry of Environment, Solid Waste Management and Climate Change",SG_HAZ_CMRBASEL,480,PT,2025-03-21T00:00:00,2020-2024,20.0
+2025,A,0,"Ministry of Environment, Solid Waste Management and Climate Change",SG_HAZ_CMRBASEL,480,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,"Environment and Climate Change Division, Minsitry of Enviroment, Solid Waste Management and Climate Change",SG_HAZ_CMRMNMT,480,PT,2025-03-25T00:00:00,2020-2024,66.67
+2025,A,0,"Environment and Climate Change Division, Minsitry of Enviroment, Solid Waste Management and Climate Change",SG_HAZ_CMRMNMT,480,PT,2025-03-25T00:00:00,2020-2024,66.67
+2015,A,0,"National Ozone Unit, Ministry of Environment, Solid Waste Management and Climare Change",SG_HAZ_CMRMNTRL,480,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,"National Ozone Unit, Ministry of Environment, Solid Waste Management and Climare Change",SG_HAZ_CMRMNTRL,480,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,"National Ozone Unit, Ministry of Environment, Solid Waste Management and Climare Change",SG_HAZ_CMRMNTRL,480,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,Ministry of Health and Wellness,SG_HAZ_CMRROTDAM,480,PT,2025-03-21T00:00:00,2020-2024,84.0
+2020,A,0,Ministry of Health and Wellness,SG_HAZ_CMRROTDAM,480,PT,2025-03-21T00:00:00,2020-2024,97.0
+2025,A,0,Ministry of Health and Wellness,SG_HAZ_CMRROTDAM,480,PT,2025-03-21T00:00:00,2020-2024,93.44
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,480,PT,2025-03-21T00:00:00,2020-2024,67.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,480,PT,2025-03-21T00:00:00,2020-2024,63.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,480,PT,2025-03-21T00:00:00,2020-2024,100.0

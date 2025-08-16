@@ -1,0 +1,28 @@
+Year,OBS_STATUS,UNIT_MULT,BASE_PER,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2021,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CUL_PBPV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,9.08942
+2022,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CUL_PBPV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,12.63753
+2023,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CUL_PBPV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,21.69301
+2019,A,0,2017,Partial data; Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,14.97313
+2020,A,0,2017,Partial data; Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,14.98551
+2021,A,0,2017,Partial data; Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,11.52198
+2022,A,0,2017,Partial data; Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,13.06802
+2023,A,0,2017,Partial data; Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,21.22003
+2019,A,0,2017,Partial data; Does not include public expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_LOCAL,CON_PPP_USD,2025-03-05T00:00:00,2023,0.07166
+2020,A,0,2017,Partial data; Does not include public expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_LOCAL,CON_PPP_USD,2025-03-05T00:00:00,2023,0.08527
+2021,A,0,2017,Partial data; Does not include public expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_LOCAL,CON_PPP_USD,2025-03-05T00:00:00,2023,0.11335
+2022,A,0,2017,Partial data; Does not include public expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_LOCAL,CON_PPP_USD,2025-03-05T00:00:00,2023,0.07619
+2023,A,0,2017,Partial data; Does not include public expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_LOCAL,CON_PPP_USD,2025-03-05T00:00:00,2023,0.19595
+2019,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2023,14.90147
+2020,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2023,14.90024
+2021,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2023,11.40864
+2022,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2023,12.99182
+2023,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,480,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2023,21.02408
+2021,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PBPV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,12.03639
+2022,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PBPV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,18.04829
+2023,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PBPV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,27.23704
+2021,A,0,2017,Does not include private expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,0.51441
+2022,A,0,2017,Does not include private expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,4.98027
+2023,A,0,2017,Does not include private expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,6.01701
+2021,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_NAT_PBPV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,2.94698
+2022,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_NAT_PBPV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,5.41075
+2023,A,0,2017,No regional governmental structure,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_NAT_PBPV,480,None,CON_PPP_USD,2025-03-05T00:00:00,2023,5.54403

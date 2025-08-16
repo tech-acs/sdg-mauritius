@@ -1,0 +1,43 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2000,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,7.3
+2001,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,8.8
+2002,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,10.3
+2003,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,12.2
+2004,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,13.7
+2005,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,15.2
+2006,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,16.7
+2007,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,20.2
+2008,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,21.8
+2009,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,22.5
+2010,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,28.3
+2011,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,35.0
+2012,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,35.4
+2013,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,40.1
+2014,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,44.8
+2015,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,50.1
+2016,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,52.2
+2017,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,55.4
+2018,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,58.6
+2019,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,61.7
+2020,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,67.7
+2021,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,71.6
+2022,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,75.5
+2023,A,0,Statistics Mauritius,IT_USE_II99,480,None,PT,2025-03-08T00:00:00,2023,Aged 5 and older. NSO estimate.,79.5
+2008,A,0,Statistics Mauritius,IT_USE_II99,480,F,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,20.2
+2010,A,0,Statistics Mauritius,IT_USE_II99,480,F,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,26.0
+2012,A,0,Statistics Mauritius,IT_USE_II99,480,F,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,33.5
+2014,A,0,Statistics Mauritius,IT_USE_II99,480,F,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,41.7
+2015,A,0,Statistics Mauritius,IT_USE_II99,480,F,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,45.7
+2017,A,0,Statistics Mauritius,IT_USE_II99,480,F,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,53.0
+2018,A,0,Statistics Mauritius,IT_USE_II99,480,F,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,56.4
+2019,A,0,Statistics Mauritius,IT_USE_II99,480,F,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,60.1
+2020,A,0,Statistics Mauritius,IT_USE_II99,480,F,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,66.5
+2008,A,0,Statistics Mauritius,IT_USE_II99,480,M,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,23.5
+2010,A,0,Statistics Mauritius,IT_USE_II99,480,M,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,30.8
+2012,A,0,Statistics Mauritius,IT_USE_II99,480,M,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,37.3
+2014,A,0,Statistics Mauritius,IT_USE_II99,480,M,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,48.0
+2015,A,0,Statistics Mauritius,IT_USE_II99,480,M,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,54.7
+2017,A,0,Statistics Mauritius,IT_USE_II99,480,M,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,57.9
+2018,A,0,Statistics Mauritius,IT_USE_II99,480,M,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,60.9
+2019,A,0,Statistics Mauritius,IT_USE_II99,480,M,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,63.4
+2020,A,0,Statistics Mauritius,IT_USE_II99,480,M,PT,2025-03-08T00:00:00,2020,Aged 5 and older.,69.0

@@ -1,0 +1,24 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2000,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,3.0
+2001,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,2.64
+2002,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,2.67
+2003,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,2.66
+2004,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,3.4
+2005,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,3.32
+2006,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,2.68
+2007,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,2.98
+2008,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,3.17
+2009,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC3_D,PT,2025-02-27T00:00:00,2009,,3.26
+2010,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.57
+2011,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.65
+2012,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.13
+2013,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.5
+2014,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.81
+2015,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.84
+2016,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,5.04
+2017,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.44
+2018,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.36
+2019,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.57
+2020,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,3.95
+2021,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,5.16
+2022,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,480,ISIC4_C,PT,2025-02-27T00:00:00,2022,Data reporting transitioned from ISIC Revision 3 to ISIC Revision 4,4.81

@@ -1,0 +1,16 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,URBANISATION,EDUCATION_LEV,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2020,A,0,Mauritius CMPHS 2020 (GEMR). Data extracted on 25 February 2025.,SE_TOT_CPLR,480,None,None,ISCED11_2,PT,2025-03-05T00:00:00,2020,,85.26
+2017,A,0,Mauritius CMPHS 2020 (GEMR). Data extracted on 25 February 2025.,SE_TOT_CPLR,480,None,None,ISCED11_3,PT,2025-03-05T00:00:00,2020,,69.49153
+2020,A,0,Mauritius CMPHS 2020 (GEMR). Data extracted on 25 February 2025.,SE_TOT_CPLR,480,None,None,ISCED11_3,PT,2025-03-05T00:00:00,2020,,48.43
+2017,A,0,Mauritius Afrobarometer 2017. The survey collected data on educational attainment for ages 18 and above. Data extracted on 25 February 2025.,SE_TOT_CPLR,480,None,R,ISCED11_3,PT,2025-03-05T00:00:00,2017,,74.28571
+2017,A,0,Mauritius Afrobarometer 2017. The survey collected data on educational attainment for ages 18 and above. Data extracted on 25 February 2025.,SE_TOT_CPLR,480,None,U,ISCED11_3,PT,2025-03-05T00:00:00,2017,This data point is NOT APPLICABLE for the submitting nation.,0.0
+2020,A,0,Mauritius CMPHS 2020 (GEMR). Data extracted on 25 February 2025.,SE_TOT_CPLR,480,F,None,ISCED11_2,PT,2025-03-05T00:00:00,2020,,94.27
+2017,A,0,Mauritius CMPHS 2020 (GEMR). Data extracted on 25 February 2025.,SE_TOT_CPLR,480,F,None,ISCED11_3,PT,2025-03-05T00:00:00,2020,,76.66667
+2020,A,0,Mauritius CMPHS 2020 (GEMR). Data extracted on 25 February 2025.,SE_TOT_CPLR,480,F,None,ISCED11_3,PT,2025-03-05T00:00:00,2020,,54.06
+2017,A,0,Mauritius Afrobarometer 2017. The survey collected data on educational attainment for ages 18 and above. Data extracted on 25 February 2025.,SE_TOT_CPLR,480,F,R,ISCED11_3,PT,2025-03-05T00:00:00,2017,This data point is NOT APPLICABLE for the submitting nation.,0.0
+2017,A,0,Mauritius Afrobarometer 2017. The survey collected data on educational attainment for ages 18 and above. Data extracted on 25 February 2025.,SE_TOT_CPLR,480,F,U,ISCED11_3,PT,2025-03-05T00:00:00,2017,This data point is NOT APPLICABLE for the submitting nation.,0.0
+2020,A,0,Mauritius CMPHS 2020 (GEMR). Data extracted on 25 February 2025.,SE_TOT_CPLR,480,M,None,ISCED11_2,PT,2025-03-05T00:00:00,2020,,77.72
+2017,A,0,Mauritius CMPHS 2020 (GEMR). Data extracted on 25 February 2025.,SE_TOT_CPLR,480,M,None,ISCED11_3,PT,2025-03-05T00:00:00,2020,,62.06897
+2020,A,0,Mauritius CMPHS 2020 (GEMR). Data extracted on 25 February 2025.,SE_TOT_CPLR,480,M,None,ISCED11_3,PT,2025-03-05T00:00:00,2020,,42.99
+2017,A,0,Mauritius Afrobarometer 2017. The survey collected data on educational attainment for ages 18 and above. Data extracted on 25 February 2025.,SE_TOT_CPLR,480,M,R,ISCED11_3,PT,2025-03-05T00:00:00,2017,This data point is NOT APPLICABLE for the submitting nation.,0.0
+2017,A,0,Mauritius Afrobarometer 2017. The survey collected data on educational attainment for ages 18 and above. Data extracted on 25 February 2025.,SE_TOT_CPLR,480,M,U,ISCED11_3,PT,2025-03-05T00:00:00,2017,This data point is NOT APPLICABLE for the submitting nation.,0.0

@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,UPPER_BOUND,LOWER_BOUND,SOURCE_DETAIL,SERIES,REF_AREA,CUST_BREAKDOWN,UNIT_MEASURE,CUST_BREAKDOWN_LB,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,Mooring Name:  Albion | LATITUDE: -20.211 | LONGITUDE: 57.571,,,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,480,C01,PH,ALBION,2025-03-28T00:00:00,2024,8.067
+2020,A,0,Mooring Name:  Albion | LATITUDE: -20.211 | LONGITUDE: 57.571,,,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,480,C01,PH,ALBION,2025-03-28T00:00:00,2024,8.115
+2024,A,0,Mooring Name:  Albion | LATITUDE: -20.211 | LONGITUDE: 57.571,,,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,480,C01,PH,ALBION,2025-03-28T00:00:00,2024,8.014
+2019,A,0,Mooring Name: Albion  | LATITUDE: -20.200 | LONGITUDE: 57.300,8,8,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,480,C02,PH,Albion (8km offshore),2025-03-28T00:00:00,2021,7.99711
+2020,A,0,Mooring Name: Albion  | LATITUDE: -20.200 | LONGITUDE: 57.300,8,8,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,480,C02,PH,Albion (8km offshore),2025-03-28T00:00:00,2021,8.015
+2021,A,0,Mooring Name: Albion  | LATITUDE: -20.200 | LONGITUDE: 57.300,8,8,Intergovernmental Oceanographic Commission (IOC) of UNESCO,ER_OAW_MNACD,480,C02,PH,Albion (8km offshore),2025-03-28T00:00:00,2021,8.0

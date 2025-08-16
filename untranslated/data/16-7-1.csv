@@ -1,0 +1,166 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,OCCUPATION,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2023,A,0,Administrative data from Judiciary,SG_DMK_JDC,480,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,1.41667
+2024,A,0,Administrative data from Judiciary,SG_DMK_JDC,480,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,1.41667
+2023,A,0,Administrative data from Judiciary,SG_DMK_JDC,480,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,2.0
+2024,A,0,Administrative data from Judiciary,SG_DMK_JDC,480,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,2.0
+2023,A,0,Administrative data from Judiciary,SG_DMK_JDC,480,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,0.58333
+2024,A,0,Administrative data from Judiciary,SG_DMK_JDC,480,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,0.58333
+2023,A,0,Administrative data from Judiciary,SG_DMK_JDC,480,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,0.0
+2024,A,0,Administrative data from Judiciary,SG_DMK_JDC,480,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,0.0
+2020,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,1.33333
+2021,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,1.36364
+2022,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,1.36364
+2023,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,1.41667
+2024,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,1.41667
+2020,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,0.66667
+2022,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,1.33333
+2023,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,2.0
+2024,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,2.0
+2020,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,0.66667
+2021,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,0.63636
+2022,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,0.63636
+2023,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,0.58333
+2024,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2024,,0.58333
+2020,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,1.33333
+2022,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,0.66667
+2023,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,0.0
+2024,A,0,Administrative data from Judiciary,SG_DMK_JDC_CNS,480,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2024,,0.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_U,_U,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2025,"Unicameral: (National Assembly), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,_X,_X,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), No Committee, Data valid as of 1 Jan of given year",0.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,M,Y_GE46,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,M,Y_GE46,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,M,Y_GE46,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,M,Y_GE46,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,M,Y_GE46,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,M,Y_GE46,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,M,Y_GE46,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,480,M,Y_GE46,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,480,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.39139
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,480,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.39139
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,480,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.39245
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,480,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.39245
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,480,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.359199
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,480,F,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,480,M,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,480,M,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,480,M,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,480,M,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2024,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,480,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year, based on available age data collected after each election",28.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,480,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year, based on available age data collected after each election",28.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,480,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year, based on available age data collected after each election",28.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,480,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year, based on available age data collected after each election",20.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,480,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year, based on available age data collected after each election",40.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,480,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year, based on available age data collected after each election",40.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,480,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year, based on available age data collected after each election",40.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,480,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year, based on available age data collected after each election",29.9
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,480,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.75987
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,480,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.76072
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,480,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.76072
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,480,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Unicameral: - (National Assembly), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.56057
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,0.72439
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,0.89747
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,0.86813
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,0.87477
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,0.89768
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,0.30588
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,0.843
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,0.63691
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,0.71375
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,1.02975
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,1.0
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,0.6085
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,1.18095
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,1.21495
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,1.27536
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,1.41176
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,1.16612
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,1.17608
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,1.16774
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,1.27361
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,0.5133
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,1.1546
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,1.20635
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,1.23744
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,1.07178
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,1.57265
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,1.5053
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,1.53769
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,1.56543
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,F,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,1.19064
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,1.27561
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,1.10253
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,1.13187
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,1.12523
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2024,,1.10232
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,1.69412
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,1.157
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,1.36309
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,1.28625
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_1112,None,RO,2025-03-24T00:00:00,2024,,0.97025
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,1.0
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,1.3915
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,0.81905
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,0.78505
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_121_1120,None,RO,2025-03-24T00:00:00,2024,,0.72464
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,0.58824
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,0.83388
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,0.82392
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,0.83226
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_21_25_26_242,None,RO,2025-03-24T00:00:00,2024,,0.72639
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,1.4867
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,0.8454
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,0.79365
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,0.76256
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_31T35X32,None,RO,2025-03-24T00:00:00,2024,,0.92822
+2020,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,0.42735
+2021,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,0.4947
+2022,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,0.46231
+2023,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,0.43457
+2024,A,0,Central Information Systems Division,SG_DMK_PSRVC,480,M,None,ISCO08_41,None,RO,2025-03-24T00:00:00,2024,,0.80936

@@ -1,0 +1,426 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,BASE_PER,Value
+2016,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLPCAP,480,None,None,KG,2025-03-21T00:00:00,2021,,,86.42016
+2017,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLPCAP,480,None,None,KG,2025-03-21T00:00:00,2021,,,193.08881
+2019,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLPCAP,480,None,None,KG,2025-03-21T00:00:00,2021,,,0.75832
+2020,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLPCAP,480,None,None,KG,2025-03-21T00:00:00,2021,,,0.00385
+2021,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLPCAP,480,None,None,KG,2025-03-21T00:00:00,2021,,,0.14705
+2007,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLR,480,None,None,PT,2025-03-21T00:00:00,2009,,,2.22292
+2008,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLR,480,None,None,PT,2025-03-21T00:00:00,2009,,,2.20325
+2009,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLR,480,None,None,PT,2025-03-21T00:00:00,2009,,,2.80408
+2016,A,0,Statistics Mauritius,EN_EWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,111820.0
+2017,A,0,Statistics Mauritius,EN_EWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,250000.0
+2019,A,0,Statistics Mauritius,EN_EWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,983.0
+2020,A,0,Statistics Mauritius,EN_EWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,5.0
+2021,A,0,Statistics Mauritius,EN_EWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,191.0
+2003,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,708.0
+2004,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,590.0
+2005,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,390.0
+2006,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,372.0
+2007,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,2000.0
+2008,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,3132.0
+2009,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,1200.0
+2010,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,1200.0
+2011,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,6200.0
+2012,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,4353.0
+2013,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,1506.79
+2014,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,1563.47
+2015,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,1391.235
+2016,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,1435.77
+2017,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,900.44
+2019,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,1405.7
+2020,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,1720.6
+2021,A,0,Statistics Mauritius,EN_HAZ_EXP,480,None,None,T,2025-03-21T00:00:00,2021,Data refer to batteries.,,932.08
+2003,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00012
+2007,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00082
+2008,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.0008
+2009,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.0008
+2010,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00079
+2011,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00166
+2012,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00167
+2013,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00165
+2014,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00166
+2015,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00166
+2016,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00166
+2017,A,0,UNEP / WESR,EN_HAZ_GENGDP,480,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2017,,2015,0.00166
+2003,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,900.0
+2007,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,7116.0
+2008,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,7330.0
+2009,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,7549.0
+2010,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,7776.0
+2011,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,17052.0
+2012,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,17734.0
+2013,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,18443.0
+2014,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,19181.0
+2015,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,19948.0
+2016,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,20746.0
+2017,A,0,Statistics Mauritius,EN_HAZ_GENV,480,None,None,T,2025-03-21T00:00:00,2017,,,21576.0
+2003,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2004,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2005,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2006,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2007,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2008,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2009,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2010,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2011,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2012,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2013,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2014,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2015,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2018,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2019,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2020,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2021,A,0,Statistics Mauritius,EN_HAZ_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2003,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,0.72444
+2007,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,5.60057
+2008,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,5.74594
+2009,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,5.89826
+2010,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,6.05924
+2011,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,13.25729
+2012,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,13.76067
+2013,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,14.28925
+2014,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,14.84468
+2015,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,15.42586
+2016,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,16.03356
+2017,A,0,UNEP / WESR,EN_HAZ_PCAP,480,None,None,KG,2025-03-21T00:00:00,2017,,,16.66434
+2007,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,1943.0
+2008,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,1800.0
+2009,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,1800.0
+2010,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,1800.0
+2011,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,1800.0
+2012,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,1800.0
+2013,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,1820.0
+2014,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,1820.0
+2015,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,1820.0
+2016,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,611.98
+2017,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_INCINRT,None,T,2025-03-21T00:00:00,2017,Data refer to clinical wastes.,,460.86
+2003,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,71.0
+2004,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,48.0
+2005,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,107.0
+2006,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,22.0
+2007,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,264.0
+2008,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,37.0
+2009,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,360.0
+2010,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,10.76
+2011,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,23.62
+2012,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,41.86
+2013,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,172.28
+2014,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,104.54
+2015,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,216.78
+2016,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,472.02
+2017,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,623.14
+2019,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,921.88
+2020,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,1059.6
+2021,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,"Data refer to acceptable hazardous wastes for landfilling such as asbestos, Clinical wastes and surgical waste. Data submitted are provisional.",,1146.3
+2007,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,Data refer to hazardous wastes that are encapsulated in concrete at Mare Chicose Landfill.,,80.0
+2010,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,Data refer to hazardous wastes that are encapsulated in concrete at Mare Chicose Landfill.,,7.58
+2011,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,Data refer to hazardous wastes that are encapsulated in concrete at Mare Chicose Landfill.,,8.8
+2012,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,Data refer to hazardous wastes that are encapsulated in concrete at Mare Chicose Landfill.,,12.24
+2013,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,Data refer to hazardous wastes that are encapsulated in concrete at Mare Chicose Landfill.,,17.46
+2014,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,Data refer to hazardous wastes that are encapsulated in concrete at Mare Chicose Landfill.,,6.76
+2015,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,Data refer to hazardous wastes that are encapsulated in concrete at Mare Chicose Landfill.,,0.02
+2016,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,Data refer to hazardous wastes that are encapsulated in concrete at Mare Chicose Landfill.,,0.0
+2007,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,1693.0
+2008,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,974.68
+2009,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,1275.45
+2010,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,1005.32
+2011,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,1027.98
+2012,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,944.11
+2013,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,1146.5675
+2014,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,1495.8503
+2015,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,2697.8362
+2016,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,3230.4199
+2017,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,3784.0
+2018,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,4653.0
+2019,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,4215.0
+2020,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,3495.0
+2021,A,0,Statistics Mauritius,EN_HAZ_TREATV,480,WT_RECYCL,None,T,2025-03-21T00:00:00,2021,Data refer to used oil.,,3447.0
+2003,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,7.88889
+2007,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,55.9303
+2008,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,38.35853
+2009,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,45.50868
+2010,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,36.3125
+2011,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,16.77457
+2012,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,15.77879
+2013,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,17.11385
+2014,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,17.86742
+2015,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,23.73489
+2016,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,20.79639
+2017,A,0,Statistics Mauritius,EN_HAZ_TRTDISR,480,None,None,PT,2025-03-21T00:00:00,2017,,,22.63324
+2003,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,71.0
+2004,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,48.0
+2005,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,107.0
+2006,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,22.0
+2007,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,3980.0
+2008,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,2811.6799
+2009,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,3435.45
+2010,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,2823.6599
+2011,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,2860.3999
+2012,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,2798.21
+2013,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,3156.3076
+2014,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,3427.1504
+2015,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,4734.6362
+2016,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,4314.4199
+2017,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,4883.3481
+2018,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,4653.0
+2019,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,5136.9
+2020,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,4554.6
+2021,A,0,Statistics Mauritius,EN_HAZ_TRTDISV,480,None,None,T,2025-03-21T00:00:00,2021,,,4593.3
+2000,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,253170.0
+2001,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,298730.0
+2002,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,332420.0
+2003,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,359460.0
+2004,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,371890.0
+2005,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,376260.0
+2006,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,407039.0
+2007,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,395875.0
+2008,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,408490.0
+2009,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,427939.0
+2010,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,427802.0
+2011,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,419697.0
+2012,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,422711.0
+2013,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,449192.0
+2014,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,458512.0
+2015,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,486455.0
+2016,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,483003.0
+2017,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,496729.0
+2018,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,543197.0
+2019,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,537171.0
+2020,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,505093.0
+2021,A,0,Statistics Mauritius,EN_MWT_COLLV,480,None,None,T,2025-03-21T00:00:00,2021,,,501168.0
+2001,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2002,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2003,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2004,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2005,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2006,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2007,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2008,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2009,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2010,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2011,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2012,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2013,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2014,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2015,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2016,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2017,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2018,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2019,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2020,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2021,A,0,Statistics Mauritius,EN_MWT_EXP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2001,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2002,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2003,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2004,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2005,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2006,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2007,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2008,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2009,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2010,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2011,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2012,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2013,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2014,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2015,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2016,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2017,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2018,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2019,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2020,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2021,A,0,Statistics Mauritius,EN_MWT_IMP,480,None,None,T,2025-03-21T00:00:00,2021,,,0.0
+2000,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2001,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2002,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2003,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2004,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2005,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2006,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2007,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2008,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2009,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2010,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2011,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2012,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,8.22903
+2013,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,4.28703
+2014,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,8.94895
+2015,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,7.8073
+2016,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,7.93121
+2017,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_COMPOST,None,PT,2025-03-21T00:00:00,2017,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,2.92574
+2000,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,99.98025
+2001,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,99.98996
+2002,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,96.98574
+2003,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,100.01113
+2004,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,100.00269
+2005,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,100.01063
+2006,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,100.0
+2007,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,97.77834
+2008,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,97.79675
+2009,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,97.19592
+2010,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,100.0
+2011,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,100.0
+2012,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,91.77097
+2013,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,95.71297
+2014,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,91.05105
+2015,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,92.1927
+2016,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,92.06879
+2017,A,0,Statistics Mauritius,EN_MWT_TREATR,480,WT_LANDFIL,None,PT,2025-03-21T00:00:00,2017,,,97.07426
+2000,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2001,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2002,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2003,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2004,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2005,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2006,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2007,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2008,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2009,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2010,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2011,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2012,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,34785.0
+2013,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,19257.0
+2014,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,41032.0
+2015,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,37979.0
+2016,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,38308.0
+2017,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,14533.0
+2018,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2019,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2020,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2021,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_COMPOST,None,T,2025-03-21T00:00:00,2021,"Composting plant ceased operation since April 2017, pending clearance from the Department of Environment.",,0.0
+2000,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,253120.0
+2001,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,298700.0
+2002,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,322400.0
+2003,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,359500.0
+2004,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,371900.0
+2005,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,376300.0
+2006,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,407039.0
+2007,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,387080.0
+2008,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,399488.0
+2009,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,415948.0
+2010,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,427802.0
+2011,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,419697.0
+2012,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,387926.0
+2013,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,429935.0
+2014,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,417480.0
+2015,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,448476.0
+2016,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,444695.0
+2017,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,482196.0
+2018,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,543197.0
+2019,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,537147.0
+2020,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,509094.0
+2021,A,0,Statistics Mauritius,EN_MWT_TREATV,480,WT_LANDFIL,None,T,2025-03-21T00:00:00,2021,,,501168.0
+2000,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,265870.0
+2001,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,306710.0
+2002,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,345250.0
+2003,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,371080.0
+2004,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,381090.0
+2005,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,382360.0
+2006,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,407039.0
+2007,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,395875.0
+2008,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,408493.0
+2009,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,427939.0
+2010,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,427802.0
+2011,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,419697.0
+2012,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,422711.0
+2013,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,449192.0
+2014,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,458512.0
+2015,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,486455.0
+2016,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,444695.0
+2017,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,None,T,2025-03-21T00:00:00,2017,"Total waste generation excludes Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning supply (ISIC 35).",,482196.0
+2006,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,3752.0
+2007,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,3387.0
+2008,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,6867.0
+2009,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,7209.0
+2010,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,6339.0
+2011,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,5942.0
+2012,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,6061.0
+2013,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,5316.0
+2014,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,5707.0
+2015,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,6333.0
+2016,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,7028.0
+2017,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_A,T,2025-03-21T00:00:00,2017,Data collected at the landfill. The rise is from poultry.,,7576.0
+2000,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,5860.0
+2001,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,4270.0
+2002,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,6430.0
+2003,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,4420.0
+2004,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,3100.0
+2005,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,2340.0
+2006,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,10675.0
+2007,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,15234.0
+2008,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,13946.0
+2009,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,10596.0
+2010,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,12521.0
+2011,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,12097.0
+2012,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,8283.0
+2013,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,7377.0
+2014,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,5399.0
+2015,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,4980.0
+2016,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,4547.0
+2017,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,5588.0
+2018,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,5062.0
+2019,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,1552.0
+2020,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,3680.0
+2021,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_C,T,2025-03-21T00:00:00,2021,,,1809.0
+2000,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,6840.0
+2001,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,3710.0
+2002,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,6400.0
+2003,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,7200.0
+2004,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,6100.0
+2005,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,3760.0
+2006,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,1109.0
+2007,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,502.0
+2008,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,2070.0
+2009,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,671.0
+2010,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,2394.0
+2011,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,5306.0
+2012,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,5601.0
+2013,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,6141.0
+2014,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,2363.0
+2015,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,1488.0
+2016,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,2757.0
+2017,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,2090.0
+2018,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,5009.0
+2019,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,9578.0
+2020,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,16082.0
+2021,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_F,T,2025-03-21T00:00:00,2021,Decrease in construction waste due to a  slowdown in this sector in 2014-2015.,,7102.0
+2000,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,1870.0
+2001,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,5830.0
+2002,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,7410.0
+2003,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,6560.0
+2004,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,6390.0
+2005,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,12460.0
+2006,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,3752.0
+2007,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,9171.0
+2008,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,2750.0
+2009,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,7473.0
+2010,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,3732.0
+2011,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,1455.0
+2012,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,2114.0
+2013,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,2243.0
+2014,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,2224.0
+2015,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,3680.0
+2016,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,2331.0
+2017,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_S,T,2025-03-21T00:00:00,2017,"Includes data from Agriculture, forestry and fishing (ISIC 01-03), Mining and quarrying (ISIC 05-09) and Electricity, gas, steam and air conditioning (ISIC 35).",,4511.0
+2000,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,251300.0
+2001,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,292900.0
+2002,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,325010.0
+2003,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,352900.0
+2004,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,365500.0
+2005,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,363800.0
+2006,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,387751.0
+2007,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,367581.0
+2008,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,382860.0
+2009,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,401990.0
+2010,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,402816.0
+2011,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,394897.0
+2012,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,400652.0
+2013,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,428115.0
+2014,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,442819.0
+2015,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,469974.0
+2016,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,428032.0
+2017,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,462431.0
+2018,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,522200.0
+2019,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,512910.0
+2020,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,475940.0
+2021,A,0,Statistics Mauritius,EN_TWT_GENV,480,None,ISIC4_T,T,2025-03-21T00:00:00,2021,,,477790.0

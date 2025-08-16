@@ -1,0 +1,14 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,URBANISATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,"Proportion of urban population living in inadequate housing (net monthly expenditure on housing exceeding 30% of the total monthly income of the household) (%). The housing cost overburden rate is the percentage of the population living in households where the total housing costs ('net' of housing allowances) represent more than 30 % of disposable income ('net' of housing allowances). Designation and data provided by the country and compiled by UNHabitat. The designations employed do not imply the expression of any opinion whatsoever on the part of the Secretariat of the United Nations concerning the legal status of any country, territory, city or area; or of its authorities, or concerning the delimitation of its frontiers or boundaries.","Statistics Mauritius, Household Budget Survey",EN_LND_INDQTHSNG,480,None,PT,2025-07-11T00:00:00,2017,2.8
+2000,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,76.73784
+2002,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,74.76156
+2004,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,72.35662
+2006,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,69.89404
+2008,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,67.40634
+2010,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,64.81973
+2012,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,62.16985
+2014,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,59.52948
+2016,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,56.84264
+2018,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,53.3709
+2020,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,51.93824
+2022,A,0,,United Nations Human Settlements Programme (UN-HABITAT),EN_LND_SLUM,480,U,PT,2025-06-25T00:00:00,2022,48.68591

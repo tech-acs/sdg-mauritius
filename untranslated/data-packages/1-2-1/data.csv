@@ -1,0 +1,3 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2012,A,0,"Source: HBS, income based relative (50% of median income) poverty line in per adult equivalent terms","Poverty and Inequality Platform, World Bank",SI_POV_NAHC,480,PT,2025-08-11T00:00:00,2017,7.9
+2017,A,0,"Source: HBS, income based relative (50% of median income) poverty line in per adult equivalent terms","Poverty and Inequality Platform, World Bank",SI_POV_NAHC,480,PT,2025-08-11T00:00:00,2017,10.3

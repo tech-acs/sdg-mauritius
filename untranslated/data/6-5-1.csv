@@ -1,0 +1,16 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD,480,PT,2025-03-21T00:00:00,2023,64
+2020,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD,480,PT,2025-03-21T00:00:00,2023,68
+2023,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD,480,PT,2025-03-21T00:00:00,2023,68
+2017,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_EE,480,PT,2024-05-08T00:00:00,2023,65
+2020,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_EE,480,PT,2024-05-08T00:00:00,2023,70
+2023,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_EE,480,PT,2024-05-08T00:00:00,2023,68
+2017,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_FI,480,PT,2024-05-08T00:00:00,2023,70
+2020,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_FI,480,PT,2024-05-08T00:00:00,2023,73
+2023,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_FI,480,PT,2024-05-08T00:00:00,2023,73
+2017,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_IP,480,PT,2024-05-08T00:00:00,2023,63
+2020,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_IP,480,PT,2024-05-08T00:00:00,2023,67
+2023,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_IP,480,PT,2024-05-08T00:00:00,2023,67
+2017,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_MI,480,PT,2024-05-08T00:00:00,2023,60
+2020,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_MI,480,PT,2024-05-08T00:00:00,2023,63
+2023,A,0,"Water Resources Unit, Ministry of Energy and Public Utilities",ER_H2O_IWRMD_MI,480,PT,2024-05-08T00:00:00,2023,63

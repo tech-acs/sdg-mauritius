@@ -1,0 +1,16 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,Aged 5 and older. NSO estimate.,ITU estimate.,IT_MOB_OWN,480,None,PT,2025-03-06T00:00:00,2023,75.7
+2018,A,0,Aged 5 and older. NSO estimate.,ITU estimate.,IT_MOB_OWN,480,None,PT,2025-03-06T00:00:00,2023,76.9
+2019,A,0,Aged 5 and older. NSO estimate.,ITU estimate.,IT_MOB_OWN,480,None,PT,2025-03-06T00:00:00,2023,78.1
+2020,A,0,Aged 5 and older. NSO estimate.,ITU estimate.,IT_MOB_OWN,480,None,PT,2025-03-06T00:00:00,2023,82.9
+2021,A,0,Aged 5 and older. NSO estimate.,ITU estimate.,IT_MOB_OWN,480,None,PT,2025-03-06T00:00:00,2023,84.5
+2022,A,0,Aged 5 and older. NSO estimate.,ITU estimate.,IT_MOB_OWN,480,None,PT,2025-03-06T00:00:00,2023,87.0
+2023,A,0,Aged 5 and older. NSO estimate.,ITU estimate.,IT_MOB_OWN,480,None,PT,2025-03-06T00:00:00,2023,89.6
+2017,A,0,Aged 5 and older.,Statistics Mauritius,IT_MOB_OWN,480,F,PT,2025-03-06T00:00:00,2020,72.8
+2018,A,0,Aged 5 and older.,Statistics Mauritius,IT_MOB_OWN,480,F,PT,2025-03-06T00:00:00,2020,74.6
+2019,A,0,Aged 5 and older.,Statistics Mauritius,IT_MOB_OWN,480,F,PT,2025-03-06T00:00:00,2020,76.1
+2020,A,0,Aged 5 and older.,Statistics Mauritius,IT_MOB_OWN,480,F,PT,2025-03-06T00:00:00,2020,80.7
+2017,A,0,Aged 5 and older.,Statistics Mauritius,IT_MOB_OWN,480,M,PT,2025-03-06T00:00:00,2020,78.7
+2018,A,0,Aged 5 and older.,Statistics Mauritius,IT_MOB_OWN,480,M,PT,2025-03-06T00:00:00,2020,79.2
+2019,A,0,Aged 5 and older.,Statistics Mauritius,IT_MOB_OWN,480,M,PT,2025-03-06T00:00:00,2020,80.3
+2020,A,0,Aged 5 and older.,Statistics Mauritius,IT_MOB_OWN,480,M,PT,2025-03-06T00:00:00,2020,85.1

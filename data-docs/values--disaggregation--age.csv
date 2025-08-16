@@ -1,0 +1,27 @@
+Value,Disaggregation combinations using this value,Number of indicators
+_U,1,1
+_X,3,1
+M0,2,1
+None,144,8
+Y0,6,1
+Y0T14,44,4
+Y0T17,8,1
+Y0T4,19,4
+Y0T45,3,1
+Y10T14,1,1
+Y15T19,1,1
+Y15T24,59,8
+Y15T49,8,4
+Y15T64,5,3
+Y25T54,4,2
+Y25T74,42,1
+Y30T69,3,1
+Y55T64,4,2
+Y_GE10,6,1
+Y_GE15,128,14
+Y_GE18,10,1
+Y_GE25,7,3
+Y_GE46,4,1
+Y_GE50,3,1
+Y_GE65,4,2
+Y_GE75,36,1
